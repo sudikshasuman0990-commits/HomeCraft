@@ -1,0 +1,507 @@
+
+/* Basic Page Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F7F7F2;
+    color: #333B33;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Header Styling */
+
+header {
+    background-color: #314B3C;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Website Name */
+
+header h1 {
+    font-size: 28px;
+}
+
+/* Navigation Links */
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 15px;
+}
+
+/* Navigation Hover Effect */
+
+nav a:hover {
+    color: #E9EBDD;
+}
+
+/* Home Section Styling */
+
+#home {
+    background-color: #E9EBDD;
+    padding: 80px 40px;
+    text-align: center;
+    background-image: url("Living_room.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 80px 40px;
+    text-align: center;
+
+}
+
+/* Main Heading */
+
+#home h2 {
+    font-size: 38px;
+    color: #314B3C;
+    margin-bottom: 20px;
+}
+
+/* Description */
+
+#home p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Start Project Link */
+
+#home a {
+    display: inline-block;
+    background-color: #314B3C;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+}
+
+/* Button Hover Effect */
+
+#home a:hover {
+    background-color: #71866B;
+}
+
+/* Project Requirements Section */
+
+#requirements {
+    padding: 50px 40px;
+    background-color: white;
+    text-align: center;
+}
+
+#requirements h2 {
+    color: #314B3C;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+#requirements p {
+    margin-bottom: 20px; 
+}
+
+/* Form Styling */
+#requirements form {
+    max-width: 600px;
+    margin: auto;
+    text-align: left; 
+}
+
+/* Labels */
+#requirements label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Input Fields and Dropdowns */
+
+#requirements input,
+#requirements select,
+#requirements textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #CCCCCC;
+    border-radius: 5px;
+    font-size: 15px;
+} 
+
+/* Submit Button */
+#requirements button {
+    background-color: #314B3C;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer; 
+}  
+
+/* Button Hover */
+ #requirements button:hover {
+    background-color: #71866B;
+}
+
+
+/* Contractor Profiles and Proposals */
+#contractors,
+#proposals {
+    padding: 50px 40px;
+    text-align: center;
+    
+} 
+#contractors img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 10px rgba(49, 75, 60, 0.18);
+}
+
+
+/* Section Headings */
+
+#contractors h2,
+#proposals h2 {
+    color: #314B3C;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+/* Contractor and Proposal Cards */
+#contractors div,
+#proposals div {
+    background-color: white;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 800px;
+    border: 1px solid #DDDDDD;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    text-align: left;
+} 
+
+/* Card Headings */
+
+#contractors h3,
+#proposals h3 {
+    color: #314B3C;
+    margin-bottom: 12px;
+}
+
+/* Card Paragraphs */
+
+#contractors p,
+#proposals p {
+    margin-bottom: 8px;
+}
+
+/* Proposal Lists */
+#proposals ul {
+    padding-left: 25px;
+} 
+
+#proposals li {
+    margin-bottom: 5px;
+}
+/* Scope Comparison Section */
+
+#comparison {
+    padding: 50px 40px;
+    background-color: #E9EBDD;
+    text-align: center;
+}
+
+/* Comparison Section Heading */
+
+#comparison h2 {
+    color: #314B3C;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+/* Comparison Table */
+
+#comparison table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+/* Table Headings and Cells */
+
+#comparison th,
+#comparison td {
+    border: 1px solid #CCCCCC;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Table Header Row */
+
+#comparison th {
+    background-color: #314B3C;
+    color: white;
+}
+
+/* Alternate Table Row Colour */
+
+#comparison tr:nth-child(even) {
+    background-color: #F7F7F2;
+}
+/* Materials Section */
+
+#materials {
+    padding: 50px 40px;
+    background-color: white;
+    text-align: center;
+}
+
+/* Materials Heading */
+
+#materials h2 {
+    color: #314B3C;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+/* Individual Material Cards */
+
+#materials div {
+    background-color: #F7F7F2;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 800px;
+    border: 1px solid #DDDDDD;
+    border-radius: 8px;
+    text-align: left;
+}
+
+/* Material Names */
+
+#materials h3 {
+    color: #314B3C;
+    margin-bottom: 10px;
+}
+
+/* Material Descriptions */
+
+#materials p {
+    margin-bottom: 8px;
+}
+
+/* Project Timeline Section */
+
+#timeline {
+    padding: 50px 40px;
+    background-color: #E9EBDD;
+    text-align: center;
+}
+
+/* Timeline Heading */
+
+#timeline h2 {
+    color: #314B3C;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+/* Timeline Stage Cards */
+
+#timeline div {
+    background-color: white;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 800px;
+    border: 1px solid #DDDDDD;
+    border-radius: 8px;
+    text-align: left;
+}
+
+/* Timeline Stage Names */
+
+#timeline h3 {
+    color: #314B3C;
+    margin-bottom: 10px;
+}
+
+/* Timeline Descriptions */
+
+#timeline p {
+    margin-bottom: 8px;
+}
+/* Contractor Selection Section */
+
+#selection {
+    padding: 50px 40px;
+    background-color: white;
+    text-align: center;
+}
+
+/* Selection Section Heading */
+
+#selection h2 {
+    color: #314B3C;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+/* Individual Contractor Selection Cards */
+
+#selection div {
+    background-color: #F7F7F2;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 800px;
+    border: 1px solid #DDDDDD;
+    border-radius: 8px;
+    text-align: left;
+}
+
+/* Contractor Names */
+
+#selection h3 {
+    color: #314B3C;
+    margin-bottom: 12px;
+}
+
+/* Contractor Details */
+
+#selection p {
+    margin-bottom: 10px;
+}
+
+/* Selection Dropdown */
+
+#selection select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #CCCCCC;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+/* Selection Button */
+
+#selection button {
+    background-color: #314B3C;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Selection Button Hover */
+
+#selection button:hover {
+    background-color: #71866B;
+}
+/* Footer Styling */
+
+footer {
+    background-color: #314B3C;
+    color: white;
+    padding: 30px 40px;
+    text-align: center;
+}
+
+/* Footer Heading */
+
+footer h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* Footer Paragraphs */
+
+footer p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* Footer Links */
+
+footer a {
+    color: #E9EBDD;
+    text-decoration: none;
+}
+
+/* Footer Link Hover */
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+
+/* Responsive Design for Smaller Screens */
+
+@media screen and (max-width: 768px) {
+
+    /* Header */
+
+    header {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    /* Navigation */
+
+    nav {
+        margin-top: 15px;
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    /* Section Spacing */
+
+    #home,
+    #requirements,
+    #contractors,
+    #proposals,
+    #comparison,
+    #materials,
+    #timeline,
+    #selection {
+        padding: 35px 20px;
+    }
+
+    /* Main Heading */
+
+    #home h2 {
+        font-size: 28px;
+    }
+
+    /* Comparison Table */
+
+    #comparison {
+        overflow-x: auto;
+    }
+
+    #comparison table {
+        min-width: 600px;
+    }
+}
+#contractors div {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#contractors div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}

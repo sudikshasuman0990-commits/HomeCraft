@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomeCraft | Renovation Contractor  Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header> 
+        <h1>🏠 HomeCraft</h1>
+
+        <nav>
+            <a href="#home"> Home </a>
+            <a href="#requirements"> Requirements </a>
+            <a href="#contractors"> Contractors </a>
+            <a href="#proposals"> Proposals </a>
+            <a href="#comparison"> Compare</a>
+            <a href="#materials"> Materials </a>
+            <a href="#timeline"> Timeline</a>
+            <a href="#selection">Selection</a>
+        </nav>
+    </header>
+    <section id="home">
+        <h2> Transform Your Home with Confidence </h2>
+        <p> 
+            Find trusted renovation contractors,compare project proposals,explore material options and plan your dream home.
+        </p>
+        <a href="#requirements"> Start Your Project</a>
+    </section>
+    <section id="requirements">
+
+    <h2>Tell Us About Your Renovation Project</h2>
+
+    <p>
+        Share your requirements so contractors can understand
+        your renovation needs.
+    </p>
+
+    <form>
+
+        <label for="customer-name">Full Name:</label>
+        <input type="text" id="customer-name" name="customer-name"
+            placeholder="Enter your full name">
+
+        <br><br>
+
+        <label for="project-type">Project Type:</label>
+        <select id="project-type" name="project-type">
+            <option value="">Select project type</option>
+            <option value="full-home">Full Home Renovation</option>
+            <option value="kitchen">Kitchen Renovation</option>
+            <option value="bathroom">Bathroom Renovation</option>
+            <option value="living-room">Living Room Renovation</option>
+        </select>
+
+        <br><br>
+
+        <label for="property-size">Property Size (sq. ft.):</label>
+        <input type="number" id="property-size" name="property-size"
+            placeholder="Enter property size">
+
+        <br><br>
+
+        <label for="location">Project Location:</label>
+        <input type="text" id="location" name="location"
+            placeholder="Enter your city">
+
+        <br><br>
+
+        <label for="budget">Estimated Budget:</label>
+        <select id="budget" name="budget">
+            <option value="">Select your budget</option>
+            <option value="below-2">Below ₹2 Lakhs</option>
+            <option value="2-5">₹2 Lakhs - ₹5 Lakhs</option>
+            <option value="5-10">₹5 Lakhs - ₹10 Lakhs</option>
+            <option value="above-10">Above ₹10 Lakhs</option>
+        </select>
+
+        <br><br>
+
+        <label for="requirements">Additional Requirements:</label>
+        <textarea id="requirements" name="requirements"
+            rows="5" cols="40"
+            placeholder="Describe your renovation requirements"></textarea>
+
+        <br><br>
+
+        <button type="submit">Submit Requirements</button>
+
+    </form>
+
+</section>
+<!-- Contractor Profiles Section -->
+<section id="contractors">
+
+    <h2>Meet Our Contractors</h2>
+
+    <p>Explore experienced professionals for your renovation project.</p>
+
+    <!-- Contractor 1 -->
+    <div>
+        <img src="Renovation_work.jpg" alt="Home renovation work">
+        <h3>BuildRight Constructions</h3>
+
+        <p><strong>Experience:</strong> 12 Years</p>
+        <p><strong>Specialisation:</strong> Full Home Renovation</p>
+        <p><strong>Location:</strong> Delhi</p>
+        <p><strong>Contact:</strong> buildright@example.com</p>
+
+    </div>
+
+    <!-- Contractor 2 -->
+    <div>
+        <img src="Kitchen.jpg" alt="Renovated kitchen">
+        <h3>DreamSpace Interiors</h3>
+
+        <p><strong>Experience:</strong> 8 Years</p>
+        <p><strong>Specialisation:</strong> Interior and Kitchen Renovation</p>
+        <p><strong>Location:</strong> Mumbai</p>
+        <p><strong>Contact:</strong> dreamspace@example.com</p>
+
+    </div>
+
+    <!-- Contractor 3 -->
+    <div>
+        <img src="Bathroom.jpg" alt="Renovated bathroom">
+        <h3>ModernNest Renovations</h3>
+
+        <p><strong>Experience:</strong> 10 Years</p>
+        <p><strong>Specialisation:</strong>Bathroom and Living Room Renovation</p>
+        <p><strong>Location:</strong> Bengaluru</p>
+        <p><strong>Contact:</strong> modernnest@example.com</p>
+
+    </div>
+
+</section>
+<!-- Renovation Proposals Section -->
+<section id="proposals">
+
+    <h2>Renovation Proposals</h2>
+
+    <p>Compare the renovation plans offered by our contractors.</p>
+
+    <!-- Proposal 1 -->
+    <div>
+
+        <h3>Proposal 1 - BuildRight Constructions</h3>
+
+        <p><strong>Estimated Cost:</strong> ₹8,50,000</p>
+
+        <p><strong>Work Description:</strong></p>
+        <p>
+            Complete home renovation including flooring,
+            wall painting, kitchen improvement and electrical work.
+        </p>
+
+        <p><strong>Services Included:</strong></p>
+        <ul>
+            <li>Flooring replacement</li>
+            <li>Interior and exterior painting</li>
+            <li>Kitchen renovation</li>
+            <li>Electrical improvements</li>
+        </ul>
+
+    </div>
+
+    <!-- Proposal 2 -->
+    <div>
+
+        <h3>Proposal 2 - DreamSpace Interiors</h3>
+
+        <p><strong>Estimated Cost:</strong> ₹7,20,000</p>
+
+        <p><strong>Work Description:</strong></p>
+        <p>
+            Modern interior renovation focusing on kitchen,
+            living room and decorative improvements.
+        </p>
+
+        <p><strong>Services Included:</strong></p>
+        <ul>
+            <li>Modular kitchen installation</li>
+            <li>Living room redesign</li>
+            <li>Wall painting and decoration</li>
+            <li>Lighting improvements</li>
+        </ul>
+
+    </div>
+
+    <!-- Proposal 3 -->
+    <div>
+
+        <h3>Proposal 3 - ModernNest Renovations</h3>
+
+        <p><strong>Estimated Cost:</strong> ₹6,80,000</p>
+
+        <p><strong>Work Description:</strong></p>
+        <p>
+            Affordable renovation focusing on bathroom,
+            flooring and living room improvements.
+        </p>
+
+        <p><strong>Services Included:</strong></p>
+        <ul>
+            <li>Bathroom remodelling</li>
+            <li>Floor tile replacement</li>
+            <li>Living room renovation</li>
+            <li>Plumbing improvements</li>
+        </ul>
+
+    </div>
+
+</section>
+
+<!-- Scope Comparison Section -->
+<section id="comparison">
+
+    <h2>Compare Contractor Proposals</h2>
+
+    <p>
+        Compare the estimated costs and services offered
+        by different contractors.
+    </p>
+
+    <table>
+
+        <tr>
+            <th>Work Details</th>
+            <th>BuildRight Constructions</th>
+            <th>DreamSpace Interiors</th>
+            <th>ModernNest Renovations</th>
+        </tr>
+
+        <tr>
+            <td>Estimated Cost</td>
+            <td>₹8,50,000</td>
+            <td>₹7,20,000</td>
+            <td>₹6,80,000</td>
+        </tr>
+
+        <tr>
+            <td>Flooring</td>
+            <td>Included</td>
+            <td>Not Included</td>
+            <td>Included</td>
+        </tr>
+
+        <tr>
+            <td>Kitchen Renovation</td>
+            <td>Included</td>
+            <td>Included</td>
+            <td>Not Included</td>
+        </tr>
+
+        <tr>
+            <td>Bathroom Renovation</td>
+            <td>Not Included</td>
+            <td>Not Included</td>
+            <td>Included</td>
+        </tr>
+
+        <tr>
+            <td>Painting</td>
+            <td>Included</td>
+            <td>Included</td>
+            <td>Not Included</td>
+        </tr>
+
+        <tr>
+            <td>Electrical Work</td>
+            <td>Included</td>
+            <td>Not Included</td>
+            <td>Not Included</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<!-- Material Details Section -->
+<section id="materials">
+
+    <h2>Material Details</h2>
+
+    <p>
+        Explore the materials proposed for different
+        parts of your home renovation.
+    </p>
+
+    <!-- Flooring Materials -->
+    <div>
+
+        <h3>Flooring</h3>
+
+        <p><strong>Material:</strong> Vitrified Tiles</p>
+        <p><strong>Quality:</strong> Premium Quality</p>
+        <p><strong>Description:</strong>
+            Durable, smooth and easy-to-maintain flooring.
+        </p>
+
+    </div>
+
+    <!-- Wall Painting -->
+    <div>
+
+        <h3>Wall Painting</h3>
+
+        <p><strong>Material:</strong> Acrylic Emulsion Paint</p>
+        <p><strong>Quality:</strong> Premium Quality</p>
+        <p><strong>Description:</strong>
+            Smooth finish with good colour durability.
+        </p>
+
+    </div>
+
+    <!-- Bathroom Tiles -->
+    <div>
+
+        <h3>Bathroom Tiles</h3>
+
+        <p><strong>Material:</strong> Anti-Skid Ceramic Tiles</p>
+        <p><strong>Quality:</strong> Standard Quality</p>
+        <p><strong>Description:</strong>
+            Water-resistant tiles with a slip-resistant surface.
+        </p>
+
+    </div>
+
+    <!-- Kitchen Woodwork -->
+    <div>
+
+        <h3>Kitchen Woodwork</h3>
+
+        <p><strong>Material:</strong> Plywood</p>
+        <p><strong>Quality:</strong> BWP Grade</p>
+        <p><strong>Description:</strong>
+            Moisture-resistant plywood suitable for kitchen cabinets.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Project Timeline Section -->
+<section id="timeline">
+
+    <h2>Project Timeline</h2>
+
+    <p>
+        Track the estimated stages of your home renovation project.
+    </p>
+
+    <!-- Timeline Stage 1 -->
+    <div>
+
+        <h3>Stage 1: Planning and Design</h3>
+        <p><strong>Duration:</strong> 5 Days</p>
+        <p>
+            Discussing requirements, preparing designs
+            and finalising the renovation plan.
+        </p>
+
+    </div>
+
+    <!-- Timeline Stage 2 -->
+    <div>
+
+        <h3>Stage 2: Material Procurement</h3>
+        <p><strong>Duration:</strong> 7 Days</p>
+        <p>
+            Selecting and purchasing the required
+            construction and renovation materials.
+        </p>
+
+    </div>
+
+    <!-- Timeline Stage 3 -->
+    <div>
+
+        <h3>Stage 3: Renovation Work</h3>
+        <p><strong>Duration:</strong> 20 Days</p>
+        <p>
+            Completing flooring, painting, electrical
+            work and other renovation activities.
+        </p>
+
+    </div>
+
+    <!-- Timeline Stage 4 -->
+    <div>
+
+        <h3>Stage 4: Inspection and Handover</h3>
+        <p><strong>Duration:</strong> 3 Days</p>
+        <p>
+            Checking the completed work and handing
+            over the renovated home to the customer.
+        </p>
+
+    </div>
+
+    <p><strong>Total Estimated Duration:</strong> 35 Days</p>
+
+</section>
+
+<!-- Contractor Selection Section -->
+<section id="selection">
+
+    <h2>Choose Your Contractor</h2>
+
+    <p>
+        Review the contractors and choose the one
+        that best matches your renovation requirements.
+    </p>
+
+    <!-- Contractor 1 -->
+    <div>
+
+        <h3>BuildRight Constructions</h3>
+
+        <p><strong>Experience:</strong> 12 Years</p>
+        <p><strong>Specialisation:</strong> Full Home Renovation</p>
+        <p><strong>Estimated Cost:</strong> ₹8,50,000</p>
+
+        <form>
+            <label for="buildright-status">
+                Select Contractor Status:
+            </label>
+
+            <select id="buildright-status" name="buildright-status">
+                <option value="">Choose Status</option>
+                <option value="shortlisted">Shortlist</option>
+                <option value="selected">Select Contractor</option>
+                <option value="not-selected">Not Selected</option>
+            </select>
+
+            <br><br>
+
+            <button type="submit">Submit Choice</button>
+        </form>
+
+    </div>
+
+    <!-- Contractor 2 -->
+    <div>
+
+        <h3>DreamSpace Interiors</h3>
+
+        <p><strong>Experience:</strong> 8 Years</p>
+        <p><strong>Specialisation:</strong> Interior Renovation</p>
+        <p><strong>Estimated Cost:</strong> ₹7,20,000</p>
+
+        <form>
+            <label for="dreamspace-status">
+                Select Contractor Status:
+            </label>
+
+            <select id="dreamspace-status" name="dreamspace-status">
+                <option value="">Choose Status</option>
+                <option value="shortlisted">Shortlist</option>
+                <option value="selected">Select Contractor</option>
+                <option value="not-selected">Not Selected</option>
+            </select>
+
+            <br><br>
+
+            <button type="submit">Submit Choice</button>
+        </form>
+
+    </div>
+
+    <!-- Contractor 3 -->
+    <div>
+
+        <h3>ModernNest Renovations</h3>
+
+        <p><strong>Experience:</strong> 10 Years</p>
+        <p><strong>Specialisation:</strong> Bathroom and Living Room Renovation</p>
+        <p><strong>Estimated Cost:</strong> ₹6,80,000</p>
+
+        <form>
+            <label for="modernnest-status">
+                Select Contractor Status:
+            </label>
+
+            <select id="modernnest-status" name="modernnest-status">
+                <option value="">Choose Status</option>
+                <option value="shortlisted">Shortlist</option>
+                <option value="selected">Select Contractor</option>
+                <option value="not-selected">Not Selected</option>
+            </select>
+
+            <br><br>
+
+            <button type="submit">Submit Choice</button>
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- Footer Section -->
+<footer id="contact">
+
+    <h2>HomeCraft</h2>
+
+    <p>
+        Your trusted platform for comparing
+        home renovation contractors and proposals.
+    </p>
+
+    <h3>Contact Information</h3>
+
+    <p>Email: homecraft@example.com</p>
+    <p>Project: Home Renovation Contractor Marketplace</p>
+
+    <p>Developed by Team Coding Ninjas</p>
+
+    <p>&copy; 2026 HomeCraft. All Rights Reserved.</p>
+    <a href="#home">Back to top</a>
+
+</footer>
+
+
+
+    
+</body>
+</html>
